@@ -1,0 +1,1190 @@
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Replayed Challenge
+warning: Challenge.lean:87:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, HexD3.hex_three_piece_min_defect, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+⚠ [18252/18348] Replayed HexD3Lib.N_G1
+warning: HexD3Lib/N_G1.lean:18:28: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_G1.lean:19:27: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_G1.lean:23:87: This simp argument is unused:
+  Bool.true_eq_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [aux_G1_open, hc, Bool.false_eq_true, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G1.lean:73:27: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_G1.lean:64:86: This simp argument is unused:
+  Bool.true_eq_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cellRegion, hc, Bool.false_eq_true, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G1.lean:74:74: This simp argument is unused:
+  Bool.true_eq_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hc, Bool.false_eq_true, ↓reduceIte] at hx hy ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G1.lean:137:30: This simp argument is unused:
+  aux_G1_open
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [c]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G1.lean:120:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_G1.lean:137:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_G1.lean:120:23: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G1.lean:137:43: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18254/18348] Replayed HexD3Lib.N_G2
+warning: HexD3Lib/N_G2.lean:45:17: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G2.lean:45:27: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst] at h1 h2
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G2.lean:54:19: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G2.lean:54:29: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G2.lean:59:19: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.snd] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G2.lean:59:29: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G2.lean:58:53: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HexD3Lib/N_G2.lean:43:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_G2.lean:44:51: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_G2.lean:53:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_G2.lean:43:51: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G2.lean:44:51: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G2.lean:53:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G2.lean:58:49: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G2.lean:58:53: Unused tactic linter: `linarith` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G2.lean:112:94: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_G2.lean:114:94: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_G2.lean:133:28: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_G2.lean:133:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_G2.lean:133:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_G2.lean:133:28: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G2.lean:133:38: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G2.lean:133:91: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18258/18348] Replayed HexD3Lib.N_S1
+warning: HexD3Lib/N_S1.lean:18:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_S1.lean:22:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_S1.lean:22:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_S1.lean:18:38: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S1.lean:22:39: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S1.lean:22:54: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18260/18348] Replayed HexD3Lib.N_S2
+warning: HexD3Lib/N_S2.lean:17:77: This simp argument is unused:
+  Prod.ext_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [aux_S2_inv, frame, reflect, rotate60, Function.iterate_succ_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_S2.lean:17:95: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HexD3Lib/N_S2.lean:17:91: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:17:95: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:23:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:71:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_S2.lean:71:75: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_S2.lean:72:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_S2.lean:72:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_S2.lean:71:63: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:71:67: Unused tactic linter: `congr 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:71:75: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:72:64: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:72:68: Unused tactic linter: `congr 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:72:76: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:77:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_S2.lean:77:75: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_S2.lean:78:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_S2.lean:78:76: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_S2.lean:77:63: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:77:67: Unused tactic linter: `congr 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:77:75: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:78:64: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:78:68: Unused tactic linter: `congr 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:78:76: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S2.lean:83:37: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:84:75: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: HexD3Lib/N_S2.lean:84:84: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: HexD3Lib/N_S2.lean:83:37: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:84:75: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: HexD3Lib/N_S2.lean:84:84: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: HexD3Lib/N_S2.lean:84:55: This simp argument is unused:
+  Bool.true_eq_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cellRegion, Set.mem_setOf_eq, aux_S2_rotCell, Equiv.coe_fn_mk, Bool.not_false, Bool.not_true,
+    Bool.false_eq_true, if_true, if_false, rotate60, Prod.fst, Prod.snd, Int.cast_add, Int.cast_sub, Int.cast_neg,
+    Int.cast_one, Int.cast_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_S2.lean:84:104: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cellRegion, Set.mem_setOf_eq, aux_S2_rotCell, Equiv.coe_fn_mk, Bool.not_false, Bool.not_true,
+    Bool.false_eq_true, Bool.true_eq_false, if_true, if_false, rotate60, Prod.snd, Int.cast_add, Int.cast_sub,
+    Int.cast_neg, Int.cast_one, Int.cast_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_S2.lean:84:114: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cellRegion, Set.mem_setOf_eq, aux_S2_rotCell, Equiv.coe_fn_mk, Bool.not_false, Bool.not_true,
+    Bool.false_eq_true, Bool.true_eq_false, if_true, if_false, rotate60, Prod.fst, Int.cast_add, Int.cast_sub,
+    Int.cast_neg, Int.cast_one, Int.cast_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_S2.lean:92:37: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:93:75: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: HexD3Lib/N_S2.lean:93:84: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: HexD3Lib/N_S2.lean:92:37: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_S2.lean:93:75: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: HexD3Lib/N_S2.lean:93:84: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: HexD3Lib/N_S2.lean:93:55: This simp argument is unused:
+  Bool.true_eq_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cellRegion, Set.mem_setOf_eq, aux_S2_refCell, Equiv.coe_fn_mk, Bool.not_false, Bool.not_true,
+    Bool.false_eq_true, if_true, if_false, reflect, Prod.fst, Prod.snd, Int.cast_add, Int.cast_sub, Int.cast_neg,
+    Int.cast_one, Int.cast_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_S2.lean:93:103: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cellRegion, Set.mem_setOf_eq, aux_S2_refCell, Equiv.coe_fn_mk, Bool.not_false, Bool.not_true,
+    Bool.false_eq_true, Bool.true_eq_false, if_true, if_false, reflect, Prod.snd, Int.cast_add, Int.cast_sub,
+    Int.cast_neg, Int.cast_one, Int.cast_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_S2.lean:93:113: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cellRegion, Set.mem_setOf_eq, aux_S2_refCell, Equiv.coe_fn_mk, Bool.not_false, Bool.not_true,
+    Bool.false_eq_true, Bool.true_eq_false, if_true, if_false, reflect, Prod.fst, Int.cast_add, Int.cast_sub,
+    Int.cast_neg, Int.cast_one, Int.cast_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_S2.lean:112:28: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [aux_S2_ref_mem]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18262/18348] Replayed HexD3Lib.N_S3
+warning: HexD3Lib/N_S3.lean:58:79: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HexD3Lib/N_S3.lean:58:75: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_S3.lean:58:79: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18264/18348] Replayed HexD3Lib.N_G4
+warning: HexD3Lib/N_G4.lean:14:50: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_G4.lean:22:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_G4.lean:56:39: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_G4.lean:61:57: This simp argument is unused:
+  ↓reduceDIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Bool.false_eq_true, ↓reduceIte] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18266/18348] Replayed HexD3Lib.GridGeometry
+warning: HexD3Lib/GridGeometry.lean:57:50: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/GridGeometry.lean:57:50: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18268/18348] Replayed HexD3Lib.N_G5
+warning: HexD3Lib/N_G5.lean:75:36: Unused tactic linter: `(try push_cast)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G5.lean:79:36: Unused tactic linter: `(try push_cast)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G5.lean:81:36: Unused tactic linter: `(try push_cast)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G5.lean:83:36: Unused tactic linter: `(try push_cast)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18270/18348] Replayed HexD3Lib.N_G6
+warning: HexD3Lib/N_G6.lean:308:60: Unused tactic linter: `push_cast at hs` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18272/18348] Replayed HexD3Lib.N_G7
+warning: HexD3Lib/N_G7.lean:82:53: aesop: failed to prove the goal after exhaustive search.
+warning: HexD3Lib/N_G7.lean:82:53: aesop: failed to prove the goal after exhaustive search.
+warning: HexD3Lib/N_G7.lean:82:59: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G7.lean:103:40: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HexD3Lib/N_G7.lean:99:57: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_G7.lean:99:57: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G7.lean:103:36: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G7.lean:103:40: Unused tactic linter: `linarith` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G7.lean:118:42: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+⚠ [18274/18348] Replayed HexD3Lib.N_G8
+warning: HexD3Lib/N_G8.lean:170:47: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: HexD3Lib/N_G8.lean:170:56: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: HexD3Lib/N_G8.lean:173:47: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: HexD3Lib/N_G8.lean:173:56: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: HexD3Lib/N_G8.lean:170:56: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cutSide, hb, Bool.false_eq_true, if_false] at hs' ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G8.lean:173:28: This simp argument is unused:
+  Bool.false_eq_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cutSide, hb, if_false, if_true] at hs' ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_G8.lean:173:47: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cutSide, hb, Bool.false_eq_true, if_true] at hs' ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18276/18348] Replayed HexD3Lib.GridRays
+warning: HexD3Lib/GridRays.lean:39:89: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/GridRays.lean:39:89: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/GridRays.lean:58:33: This simp argument is unused:
+  rayAxis
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rayParam, hexBounds, latticePoint, direction]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18280/18348] Replayed HexD3Lib.RayRecovery
+warning: HexD3Lib/RayRecovery.lean:230:54: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_ofPred_eq, hexBounds, latticePoint, Prod.snd, Int.cast_neg] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/RayRecovery.lean:230:63: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_ofPred_eq, hexBounds, latticePoint, Prod.fst, Int.cast_neg] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18284/18348] Replayed HexD3Lib.N_G11
+warning: HexD3Lib/N_G11.lean:23:79: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HexD3Lib/N_G11.lean:27:79: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HexD3Lib/N_G11.lean:29:79: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HexD3Lib/N_G11.lean:31:77: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HexD3Lib/N_G11.lean:23:75: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G11.lean:23:79: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G11.lean:27:75: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G11.lean:27:79: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G11.lean:29:75: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G11.lean:29:79: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G11.lean:31:73: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G11.lean:31:77: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G11.lean:37:56: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HexD3Lib/N_G11.lean:37:52: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_G11.lean:37:56: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18300/18348] Replayed HexD3Lib.N_T1
+warning: HexD3Lib/N_T1.lean:11:5: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: HexD3Lib/N_T1.lean:17:34: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_T1.lean:79:42: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_T1.lean:80:69: This simp argument is unused:
+  Int.cast_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tBounds, capBounds, hexBounds, GridBounds.toRegion, Int.cast_sub, Int.cast_mul,
+    Int.cast_ofNat] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T1.lean:81:8: This simp argument is unused:
+  Int.cast_sub
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tBounds, capBounds, hexBounds, GridBounds.toRegion, Int.cast_neg, Int.cast_mul,
+    Int.cast_ofNat] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T1.lean:81:22: This simp argument is unused:
+  Int.cast_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tBounds, capBounds, hexBounds, GridBounds.toRegion, Int.cast_neg, Int.cast_sub,
+    Int.cast_ofNat] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T1.lean:81:36: This simp argument is unused:
+  Int.cast_ofNat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tBounds, capBounds, hexBounds, GridBounds.toRegion, Int.cast_neg, Int.cast_sub, Int.cast_mul] at *
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18302/18348] Replayed HexD3Lib.N_T2
+warning: HexD3Lib/N_T2.lean:20:33: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: HexD3Lib/N_T2.lean:20:56: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: HexD3Lib/N_T2.lean:26:33: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: HexD3Lib/N_T2.lean:26:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: HexD3Lib/N_T2.lean:15:19: Variable name `htx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _htx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: HexD3Lib/N_T2.lean:23:58: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_T2.lean:23:58: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_T2.lean:51:27: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: HexD3Lib/N_T2.lean:53:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: HexD3Lib/N_T2.lean:66:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: HexD3Lib/N_T2.lean:66:37: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: HexD3Lib/N_T2.lean:40:4: This simp argument is unused:
+  Bool.true_eq_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowCount, tBounds, hexBounds, Matrix.cons_val_one, Matrix.cons_val_zero, Bool.false_eq_true,
+    ↓reduceIte, Nat.cast_add, Int.toNat_of_nonneg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T2.lean:40:70: This simp argument is unused:
+  Int.toNat_of_nonneg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rowCount, tBounds, hexBounds, Matrix.cons_val_one, Matrix.cons_val_zero, Bool.true_eq_false,
+    Bool.false_eq_true, ↓reduceIte, Nat.cast_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T2.lean:103:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: HexD3Lib/N_T2.lean:131:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_T2.lean:132:28: This simp argument is unused:
+  GridBounds.toRegion
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_setOf_eq, tBounds, hexBounds, Matrix.cons_val_one, Matrix.cons_val_zero, Prod.fst,
+    Prod.snd, Int.cast_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T2.lean:132:49: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_setOf_eq, tBounds, hexBounds, Matrix.cons_val_one, Matrix.cons_val_zero,
+    GridBounds.toRegion, Prod.snd, Int.cast_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T2.lean:132:59: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_setOf_eq, tBounds, hexBounds, Matrix.cons_val_one, Matrix.cons_val_zero,
+    GridBounds.toRegion, Prod.fst, Int.cast_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T2.lean:148:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_T2.lean:156:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_T2.lean:156:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_T2.lean:148:23: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_T2.lean:156:49: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_T2.lean:156:61: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18304/18348] Replayed HexD3Lib.N_T3
+warning: HexD3Lib/N_T3.lean:41:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: HexD3Lib/N_T3.lean:48:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: HexD3Lib/N_T3.lean:53:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: HexD3Lib/N_T3.lean:52:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_T3.lean:52:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_T3.lean:52:24: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_T3.lean:52:36: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18310/18348] Replayed HexD3Lib.N_E2
+warning: HexD3Lib/N_E2.lean:110:37: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18312/18348] Replayed HexD3Lib.SideEnumeration
+warning: HexD3Lib/SideEnumeration.lean:151:4: Unused tactic linter: `change
+  ((indices.map (sideLength ∘ side) : List ℝ) : Multiset ℝ) =
+    (((gridSideIndices.map (gridSideWidth B)).filter (fun w => 0 < w)).map (fun x : ℤ => (x : ℝ)) :
+      List ℝ)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18314/18348] Replayed HexD3Lib.N_E3
+warning: HexD3Lib/N_E3.lean:17:56: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_ofPred_eq, capBounds, hexBounds, Prod.snd, Int.cast_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:17:66: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_ofPred_eq, capBounds, hexBounds, Prod.fst, Int.cast_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:22:8: This simp argument is unused:
+  show n - -n - s = 2 * n - s by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) [List.filter_cons, gridSideLengths, gridSideIndices, gridSideWidth, gridSideOffset,
+    gridAxisLo, gridAxisHi, gridSectionLo, gridSectionHi, capBounds, hexBounds, show n - s - -n = 2 * n - s by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:23:8: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hsn, show 0 < n by omega, show s < n * 2 by omega, show ¬s < 0 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:23:38: This simp argument is unused:
+  show s < n * 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hsn, show 0 < n by omega, show ¬s < 0 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:24:3: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_E3.lean:41:19: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_ofPred_eq, parallelBounds, hexBounds, Int.cast_neg, Matrix.cons_val, Fin.isValue, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:41:29: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_ofPred_eq, parallelBounds, hexBounds, Int.cast_neg, Matrix.cons_val, Fin.isValue, Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:51:12: This simp argument is unused:
+  show n - (u + -n) = 2 * n - u by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) [List.filter_cons, gridSideLengths, gridSideIndices, gridSideWidth, gridSideOffset,
+    gridAxisLo, gridAxisHi, gridSectionLo, gridSectionHi, parallelBounds, hexBounds, show -u - -n = n - u by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:52:10: This simp argument is unused:
+  hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hu, hsn, hun, show 0 < n by omega, show u < n + n by omega, show s < n * 2 by omega,
+    show ¬u < 0 by omega, show n - (u + -n) = n * 2 - u by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:52:14: This simp argument is unused:
+  hu
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hsn, hun, show 0 < n by omega, show u < n + n by omega, show s < n * 2 by omega,
+    show ¬u < 0 by omega, show n - (u + -n) = n * 2 - u by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:52:18: This simp argument is unused:
+  hsn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hu, hun, show 0 < n by omega, show u < n + n by omega, show s < n * 2 by omega,
+    show ¬u < 0 by omega, show n - (u + -n) = n * 2 - u by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:53:6: This simp argument is unused:
+  show s < n * 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hu, hsn, hun, show 0 < n by omega, show u < n + n by omega, show ¬u < 0 by omega,
+    show n - (u + -n) = n * 2 - u by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:54:6: This simp argument is unused:
+  show n - (u + -n) = n * 2 - u by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hu, hsn, hun, show 0 < n by omega, show u < n + n by omega, show s < n * 2 by omega,
+    show ¬u < 0 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:57:15: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lengthsOf_eq_map, List.map_cons, List.map_nil, ← Multiset.cons_coe, Multiset.coe_nil,
+    ← Multiset.singleton_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:64:12: This simp argument is unused:
+  show n - (u + -n) = 2 * n - u by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (disch := omega) [List.filter_cons, gridSideLengths, gridSideIndices, gridSideWidth, gridSideOffset,
+    gridAxisLo, gridAxisHi, gridSectionLo, gridSectionHi, parallelBounds, hexBounds,
+    show n - s - -n = 2 * n - s by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:65:18: This simp argument is unused:
+  hsn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hu, hun, show 0 < n by omega, show u < n + n by omega, show s < n * 2 by omega,
+    show ¬u < 0 by omega, show n - (u + -n) = n * 2 - u by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:65:23: This simp argument is unused:
+  hun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hu, hsn, show 0 < n by omega, show u < n + n by omega, show s < n * 2 by omega,
+    show ¬u < 0 by omega, show n - (u + -n) = n * 2 - u by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:65:28: This simp argument is unused:
+  show 0 < n by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hu, hsn, hun, show u < n + n by omega, show s < n * 2 by omega, show ¬u < 0 by omega,
+    show n - (u + -n) = n * 2 - u by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:66:6: This simp argument is unused:
+  show s < n * 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hu, hsn, hun, show 0 < n by omega, show u < n + n by omega, show ¬u < 0 by omega,
+    show n - (u + -n) = n * 2 - u by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:66:29: This simp argument is unused:
+  show ¬u < 0 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hu, hsn, hun, show 0 < n by omega, show u < n + n by omega, show s < n * 2 by omega,
+    show n - (u + -n) = n * 2 - u by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:67:6: This simp argument is unused:
+  show n - (u + -n) = n * 2 - u by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hu, hsn, hun, show 0 < n by omega, show u < n + n by omega, show s < n * 2 by omega,
+    show ¬u < 0 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:70:15: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [lengthsOf_eq_map, List.map_cons, List.map_nil, ← Multiset.cons_coe, Multiset.coe_nil,
+    ← Multiset.singleton_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E3.lean:56:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: HexD3Lib/N_E3.lean:56:4: Unused tactic linter: `(try split_ifs) <;> try omega` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_E3.lean:69:5: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18316/18348] Replayed HexD3Lib.N_E4
+warning: HexD3Lib/N_E4.lean:48:49: This simp argument is unused:
+  Int.cast_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tBounds, hexBounds, Int.cast_neg, Matrix.cons_val_one, Matrix.cons_val_zero, Prod.fst, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E4.lean:49:49: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tBounds, hexBounds, Int.cast_neg, Int.cast_zero, Matrix.cons_val_one, Matrix.cons_val_zero,
+    Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E4.lean:49:59: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tBounds, hexBounds, Int.cast_neg, Int.cast_zero, Matrix.cons_val_one, Matrix.cons_val_zero,
+    Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E4.lean:53:6: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tBounds, hexBounds, Int.cast_neg, Matrix.cons_val, Fin.isValue, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E4.lean:53:16: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tBounds, hexBounds, Int.cast_neg, Matrix.cons_val, Fin.isValue, Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E4.lean:69:16: This simp argument is unused:
+  hsn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hs, hzero, show 0 < n by omega, show 0 < n + s by omega, show 0 < n + t by omega,
+    show ¬n - t < s by omega, show 0 < t ↔ t ≠ 0 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E4.lean:80:6: This simp argument is unused:
+  show ¬0 < n + (-n - t) by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [htm, hs, show 0 < n by omega, show 0 < n + s by omega, show t < n by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_E4.lean:81:5: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18318/18348] Replayed HexD3Lib.N_T5
+warning: HexD3Lib/N_T5.lean:69:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: HexD3Lib/N_T5.lean:77:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: HexD3Lib/N_T5.lean:84:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: HexD3Lib/N_T5.lean:87:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: HexD3Lib/N_T5.lean:76:23: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lengthsOf, hns, hnm, hnx, hnp, Ne.symm hns, Ne.symm hnm, Ne.symm hnx, Ne.symm hnp] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T5.lean:76:50: This simp argument is unused:
+  hnx
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lengthsOf, List.count_cons, hns, hnm, hnp, Ne.symm hns, Ne.symm hnm, Ne.symm hnx, Ne.symm hnp] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T5.lean:76:55: This simp argument is unused:
+  hnp
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lengthsOf, List.count_cons, hns, hnm, hnx, Ne.symm hns, Ne.symm hnm, Ne.symm hnx, Ne.symm hnp] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T5.lean:101:40: This simp argument is unused:
+  hntn'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lengthsOf, List.count_cons, hnts', hntt', hntm', hntsub', Ne.symm hntn', Ne.symm hnts', Ne.symm hntt',
+    Ne.symm hntm', Ne.symm hntsub'] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T5.lean:101:54: This simp argument is unused:
+  hntt'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lengthsOf, List.count_cons, hntn', hnts', hntm', hntsub', Ne.symm hntn', Ne.symm hnts', Ne.symm hntt',
+    Ne.symm hntm', Ne.symm hntsub'] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T5.lean:101:61: This simp argument is unused:
+  hntm'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lengthsOf, List.count_cons, hntn', hnts', hntt', hntsub', Ne.symm hntn', Ne.symm hnts', Ne.symm hntt',
+    Ne.symm hntm', Ne.symm hntsub'] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_T5.lean:101:68: This simp argument is unused:
+  hntsub'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [lengthsOf, List.count_cons, hntn', hnts', hntt', hntm', Ne.symm hntn', Ne.symm hnts', Ne.symm hntt',
+    Ne.symm hntm', Ne.symm hntsub'] at hc
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18320/18348] Replayed HexD3Lib.N_F1
+warning: HexD3Lib/N_F1.lean:13:34: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_F1.lean:61:22: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_F1.lean:66:22: Unused tactic linter: `assumption` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_F1.lean:122:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: HexD3Lib/N_F1.lean:124:8: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: HexD3Lib/N_F1.lean:123:56: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: HexD3Lib/N_F1.lean:124:8: Unused tactic linter: `dsimp [parallelBounds, capBounds, hexBounds] at hpi hpj` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18322/18348] Replayed HexD3Lib.N_F2
+warning: HexD3Lib/N_F2.lean:31:16: This simp argument is unused:
+  Nat.cast_sub hle
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spread, Nat.cast_max, Nat.cast_min]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: HexD3Lib/N_F2.lean:34:36: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18336/18348] Replayed HexD3Lib.N_M3
+warning: HexD3Lib/N_M3.lean:33:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: HexD3Lib/N_M3.lean:100:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [18346/18348] Replayed Solution
+warning: Solution.lean:14:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Solution.lean:14:18: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (18348 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, HexD3.hex_three_piece_min_defect, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl _private.HexD3Lib.N_G10.0.HexD3.t_direction_order._proof_1_1: lean4lean took 1661
+[anonymous]:thmDecl _private.HexD3Lib.N_G9.0.HexD3.sector_transitions._proof_1_1: lean4lean took 11005
+checked 40735 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 40734 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 40734 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
